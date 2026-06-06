@@ -1,0 +1,7 @@
+opencv-python
+mediapipe
+tensorflow>=2.12
+flask
+pyautogui
+numpy
+pillow
